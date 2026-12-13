@@ -1,26 +1,32 @@
-# Aurora Hub — Universal Roblox Script
+# Aurora Hub — Lite Edition (FREE)
 
-A clean universal script for Roblox: Player ESP, Aimbot, Movement, Teleport.
+Free universal Roblox script. Basic ESP and speed — enough to try it out.
 
-Works with any executor (Delta, Fluxus, Codex, Arceus X, Wave).
-PC, Android, and emulators supported.
-
-## Quick load
+## Load
 
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/zzy35150310/aurora-hub/main/AuroraHub.lua"))()
 ```
 
-## Features
+## Free version includes
 
-- **Player ESP** — boxes, names, distance, health bars, tracers, team check
-- **Aimbot** — adjustable FOV, smoothing, hit part, wall check
-- **Movement** — walk speed, jump power, fly, infinite jump
+- Player ESP — boxes, names, distance
+- Team check, max distance filter
+- Walk speed
+
+## Full version adds
+
+- **Aimbot** — adjustable FOV, smoothing, hit-part, wall check
+- **Fly** — full WASD control
 - **Teleport** — to player or coordinates
-- **Anti-AFK** — built in
+- **Infinite Jump**
+- **Anti-AFK**
+- Health bars and tracers
+- Saved configs
 
-## Note
+**Full version: https://aurorahub.sell.app**
 
-Universal script: works on most games, may be limited where anti-cheat is strict.
+## Requirements
 
-Paid version with more features: https://aurorahub.sell.app
+Any executor: Delta, Fluxus, Codex, Arceus X, Wave.
+PC, Android, emulators.
